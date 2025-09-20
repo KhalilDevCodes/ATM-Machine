@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="atm-box">
+      <h2>ATM Machine</h2>
+
+      <!-- Insert Card Section -->
+      <div id="insertCard">
+        <button onclick="insertCard()">Insert Card</button>
+      </div>
+
+      <!-- PIN Section -->
+      <div id="pinSection" class="hidden">
+        <p>Enter PIN:</p>
+        <input type="password" id="pinInput" />
+        <button onclick="checkPin()">Submit</button>
+      </div>
+
+      <!-- Options Section -->
+      <div id="options" class="hidden">
+        <button onclick="balanceInquiry()">Balance Inquiry</button>
+        <button onclick="showWithdraw()">Cash Withdrawal</button>
+        <button onclick="showDeposit()">Cash Deposit</button>
+        <button onclick="cancel()">Cancel</button>
+      </div>
+
+      <!-- Withdraw Section -->
+      <div id="withdrawSection" class="hidden">
+        <p>Enter Withdrawal Amount:</p>
+        <input type="number" id="withdrawAmount" />
+        <button onclick="cashWithdrawal()">Withdraw</button>
+        <button onclick="backToMenu()">Back</button>
+      </div>
+
+      <!-- Deposit Section -->
+      <div id="depositSection" class="hidden">
+        <p>Enter Deposit Amount:</p>
+        <input type="number" id="depositAmount" />
+        <button onclick="cashDeposit()">Deposit</button>
+        <button onclick="backToMenu()">Back</button>
+      </div>
+
+      <!-- Message -->
+      <div id="message"></div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
